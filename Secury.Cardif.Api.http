@@ -1,0 +1,6 @@
+@Secury.Cardif.Api_HostAddress = http://localhost:5062
+
+GET {{Secury.Cardif.Api_HostAddress}}/Clientes/1
+Accept: application/json
+
+###
